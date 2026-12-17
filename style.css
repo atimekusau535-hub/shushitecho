@@ -1,0 +1,7 @@
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:#1d1d1f;background:#fff;margin:0;line-height:1.8}
+main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+nav{font-size:14px;margin-bottom:32px}nav a{color:#555;margin-right:16px}
+h1{font-size:24px;margin:0 0 8px}h2{font-size:17px;margin:32px 0 4px}
+p,li{font-size:15px}a{color:#0077bb}.date{color:#777;font-size:13px}
+footer{color:#999;font-size:12px;margin-top:48px}
+@media (prefers-color-scheme:dark){body{background:#111;color:#eee}nav a{color:#aaa}a{color:#33bbee}}
